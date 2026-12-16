@@ -1,0 +1,20 @@
+{
+ "rule": "among configurations with mean paired delay difference vs actuated <= 0 on the calibration recordings, the lowest mean paired CO2 difference vs actuated (decision blocks, seed 0); if none qualifies, the lowest CO2",
+ "calibration_co2_mean_diff_vs_actuated_%": {
+  "maxpressure_s5_count": -0.27720988947431646,
+  "maxpressure_s5_halting": 0.5914018270399439,
+  "maxpressure_s10_count": -1.025953356246872,
+  "maxpressure_s10_halting": 0.8852721047106251
+ },
+ "calibration_delay_mean_diff_vs_actuated_%": {
+  "maxpressure_s5_count": -4.1947177252461145,
+  "maxpressure_s5_halting": -1.2970310886790277,
+  "maxpressure_s10_count": -5.118921146808076,
+  "maxpressure_s10_halting": -1.6496078382628054
+ },
+ "chosen": "maxpressure_s10_count",
+ "slot_s": 10.0,
+ "measure": "count",
+ "max_green_s": 60.0,
+ "written_utc": "2026-10-10 15:19:15"
+}

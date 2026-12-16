@@ -1,0 +1,20 @@
+{
+ "rule": "delay <= 0 then lowest CO2 (as Max-Pressure)",
+ "calibration_co2_mean_diff_vs_actuated_%": {
+  "advmp_W0.5": 1.1065260600263311,
+  "advmp_W1": 0.3633272447671899,
+  "advmp_W2": -0.893655078283615,
+  "advmp_W3": -1.1589647565020413
+ },
+ "calibration_delay_mean_diff_vs_actuated_%": {
+  "advmp_W0.5": -0.6467346007252268,
+  "advmp_W1": -2.8324587392253804,
+  "advmp_W2": -4.59269040370514,
+  "advmp_W3": -5.395186146733047
+ },
+ "chosen": "advmp_W3",
+ "W": 3.0,
+ "slot_s": 10.0,
+ "max_green_s": 60.0,
+ "written_utc": "2026-10-30 22:00:18"
+}

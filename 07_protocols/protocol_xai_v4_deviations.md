@@ -1,0 +1,2 @@
+# Deviations from protocol v4
+D1 (2026-10-30, after the SAMP held-out run and its decomposition were seen): a referee-type check found that Advanced-MP (Zhang et al., ICML 2022) also keeps the green for running vehicles near the stop line. It is added as an extra baseline with the same loop, the same calibration recordings and the same selection rule (delay <= 0, then lowest CO2), grid W in {0.5, 1, 2, 3}, effective range L = lane speed limit x 10 s, run once on the held-out recordings. Its result is reported whatever it is; SAMP is not changed.

@@ -1,0 +1,2 @@
+# Disclosure for protocol v2
+Before the protocol was written, one feasibility check on a single recording (Changchun 507_010, test T1, seed 0) showed that vehicles can be paired and that, in that recording, baseline stoppers had lower and non-stoppers higher CO2 and that two approaches gained and two lost. This single-recording look motivated analyses 1 and 2; all numbers in the paper come from the full analysis on 39 recordings.

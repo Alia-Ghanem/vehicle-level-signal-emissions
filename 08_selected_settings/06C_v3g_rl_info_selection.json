@@ -1,0 +1,34 @@
+{
+ "rule": "among checkpoints with mean paired delay difference vs actuated <= 0 on the calibration (training) recordings, the lowest mean paired CO2 difference vs actuated (decision blocks, seed 0); if none qualifies, the lowest CO2",
+ "calibration_co2_mean_diff_vs_actuated_%": {
+  "ppo_info_ckpt_100000_steps": 10.175343883070724,
+  "ppo_info_ckpt_125000_steps": 9.447029768700805,
+  "ppo_info_ckpt_150000_steps": 9.674710549234748,
+  "ppo_info_ckpt_175000_steps": 10.070049448055196,
+  "ppo_info_ckpt_200000_steps": 11.248778144993377,
+  "ppo_info_ckpt_225000_steps": 11.255294372515275,
+  "ppo_info_ckpt_250000_steps": 12.607075408797623,
+  "ppo_info_ckpt_25000_steps": 14.725090938860827,
+  "ppo_info_ckpt_275000_steps": 6.07297598733221,
+  "ppo_info_ckpt_300000_steps": 7.941872995206403,
+  "ppo_info_ckpt_50000_steps": 14.283105698838828,
+  "ppo_info_ckpt_75000_steps": 9.709550627896107
+ },
+ "calibration_delay_mean_diff_vs_actuated_%": {
+  "ppo_info_ckpt_100000_steps": 46.54548392453725,
+  "ppo_info_ckpt_125000_steps": 42.23620843668318,
+  "ppo_info_ckpt_150000_steps": 42.647825221413214,
+  "ppo_info_ckpt_175000_steps": 44.42689916672668,
+  "ppo_info_ckpt_200000_steps": 47.78993737234453,
+  "ppo_info_ckpt_225000_steps": 50.336246337954904,
+  "ppo_info_ckpt_250000_steps": 57.89250718650996,
+  "ppo_info_ckpt_25000_steps": 67.40344943453938,
+  "ppo_info_ckpt_275000_steps": 27.391773937282217,
+  "ppo_info_ckpt_300000_steps": 35.65626785734032,
+  "ppo_info_ckpt_50000_steps": 57.15188853182569,
+  "ppo_info_ckpt_75000_steps": 43.673221620383764
+ },
+ "chosen": "ppo_info_ckpt_275000_steps",
+ "checkpoint": "/tmp/claude-0/x/full/v2_outputs/models/06C_v3g_rl/info/ckpt_275000_steps",
+ "written_utc": "2026-10-10 17:02:36"
+}

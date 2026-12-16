@@ -1,0 +1,43 @@
+{
+ "rule": "as twin_rl_v3.py: among checkpoints with mean paired delay difference vs actuated <= 0 on the calibration (training) recordings, the lowest mean paired CO2 difference vs actuated (decision blocks, seed 0); if none qualifies, the lowest CO2",
+ "budget": 900000,
+ "calibration_co2_mean_diff_vs_actuated_%": {
+  "ppo_long_ckpt_100000_steps": 10.175343883070724,
+  "ppo_long_ckpt_150000_steps": 9.674710549234748,
+  "ppo_long_ckpt_200000_steps": 11.248778144993377,
+  "ppo_long_ckpt_250000_steps": 12.607075408797623,
+  "ppo_long_ckpt_300000_steps": 7.941872995206403,
+  "ppo_long_ckpt_350000_steps": 6.420936578716378,
+  "ppo_long_ckpt_400000_steps": 8.074850129081758,
+  "ppo_long_ckpt_450000_steps": 6.302652962425264,
+  "ppo_long_ckpt_500000_steps": 5.162389478914939,
+  "ppo_long_ckpt_50000_steps": 14.283105698838828,
+  "ppo_long_ckpt_550000_steps": 5.222626195797332,
+  "ppo_long_ckpt_600000_steps": 4.573805967532495,
+  "ppo_long_ckpt_650000_steps": 5.9711524952851125,
+  "ppo_long_ckpt_700000_steps": 5.57311312684725,
+  "ppo_long_ckpt_750000_steps": 4.670400033954413,
+  "ppo_long_ckpt_800000_steps": 4.165021377423415
+ },
+ "calibration_delay_mean_diff_vs_actuated_%": {
+  "ppo_long_ckpt_100000_steps": 46.54548392453725,
+  "ppo_long_ckpt_150000_steps": 42.647825221413214,
+  "ppo_long_ckpt_200000_steps": 47.78993737234453,
+  "ppo_long_ckpt_250000_steps": 57.89250718650996,
+  "ppo_long_ckpt_300000_steps": 35.65626785734032,
+  "ppo_long_ckpt_350000_steps": 33.78383399876001,
+  "ppo_long_ckpt_400000_steps": 37.9281170906044,
+  "ppo_long_ckpt_450000_steps": 32.979921754470176,
+  "ppo_long_ckpt_500000_steps": 30.50177781430171,
+  "ppo_long_ckpt_50000_steps": 57.15188853182569,
+  "ppo_long_ckpt_550000_steps": 32.985030591597535,
+  "ppo_long_ckpt_600000_steps": 30.468555990060302,
+  "ppo_long_ckpt_650000_steps": 34.891231417855586,
+  "ppo_long_ckpt_700000_steps": 31.531485638800167,
+  "ppo_long_ckpt_750000_steps": 29.735403254756587,
+  "ppo_long_ckpt_800000_steps": 28.83468525217276
+ },
+ "chosen": "ppo_long_ckpt_800000_steps",
+ "checkpoint": "/tmp/claude-0/x/full/v2_outputs/models/06C_v3l_rl_long/info/ckpt_800000_steps",
+ "written_utc": "2026-10-16 00:47:09"
+}

@@ -1,0 +1,46 @@
+{
+ "rule": "delay <= 0 then lowest CO2 (as PPO, SAMP, Advanced-MP); if none qualifies, lowest CO2",
+ "qualified": [
+  "presslight_ckpt_100000",
+  "presslight_ckpt_150000",
+  "presslight_ckpt_175000",
+  "presslight_ckpt_200000",
+  "presslight_ckpt_225000",
+  "presslight_ckpt_250000",
+  "presslight_ckpt_275000",
+  "presslight_ckpt_300000",
+  "presslight_ckpt_50000",
+  "presslight_ckpt_75000"
+ ],
+ "calibration_co2_mean_diff_vs_actuated_%": {
+  "presslight_ckpt_100000": 0.2537117545051294,
+  "presslight_ckpt_125000": 0.3661445506704823,
+  "presslight_ckpt_150000": -0.9184640142170144,
+  "presslight_ckpt_175000": -0.9391490606484783,
+  "presslight_ckpt_200000": -0.7123526101176134,
+  "presslight_ckpt_225000": -3.6061163516653347,
+  "presslight_ckpt_25000": -1.1348938216216842,
+  "presslight_ckpt_250000": -1.2472554434711252,
+  "presslight_ckpt_275000": -2.295012443111534,
+  "presslight_ckpt_300000": -1.2055403763388002,
+  "presslight_ckpt_50000": -1.2082079648317645,
+  "presslight_ckpt_75000": -1.3427218600736457
+ },
+ "calibration_delay_mean_diff_vs_actuated_%": {
+  "presslight_ckpt_100000": -0.5047770088492218,
+  "presslight_ckpt_125000": 3.403933953391629,
+  "presslight_ckpt_150000": -5.999832732242096,
+  "presslight_ckpt_175000": -2.1743583244540785,
+  "presslight_ckpt_200000": -4.264657957704438,
+  "presslight_ckpt_225000": -10.191701653340289,
+  "presslight_ckpt_25000": 0.385437492694775,
+  "presslight_ckpt_250000": -4.202106283791665,
+  "presslight_ckpt_275000": -7.582842581759488,
+  "presslight_ckpt_300000": -7.276546684668819,
+  "presslight_ckpt_50000": -4.137727934035066,
+  "presslight_ckpt_75000": -2.1735057637636435
+ },
+ "chosen": "presslight_ckpt_225000",
+ "checkpoint": "rev/rl/ckpt/ckpt_225000.npz (shipped as presslight_ckpt_225000.npz)",
+ "written_utc": "2026-12-16 17:29:08"
+}
