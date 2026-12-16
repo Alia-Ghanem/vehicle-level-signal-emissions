@@ -1,4 +1,4 @@
-# Paper 4: complete code
+# complete code
 
 Paper: "Vehicle-level explanation shows that adaptive signal control shifts emissions from stopping to passing vehicles and guides a stop-avoiding controller" (Scientific Reports, revision 2026-12).
 
